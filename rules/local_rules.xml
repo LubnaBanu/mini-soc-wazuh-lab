@@ -1,0 +1,17 @@
+<!-- Custom rules as tested in the lab. Add to /var/ossec/etc/rules/local_rules.xml -->
+<group name="local,syslog,sshd,">
+  <rule id="100501" level="10">
+    <if_sid>91802</if_sid>
+    <field name="win.eventdata.scriptBlockText">SOC-LAB-ENCODED-TEST</field>
+    <description>SOC Lab: Encoded PowerShell test activity detected</description>
+    <mitre><id>T1059.001</id></mitre>
+  </rule>
+
+  <rule id="100502" level="5">
+    <if_sid>67027</if_sid>
+    <field name="win.system.eventID">4688</field>
+    <description>SOC Lab: Windows process creation detected</description>
+    <group>windows_process_creation,</group>
+    <mitre><id>T1059</id></mitre>
+  </rule>
+</group>
