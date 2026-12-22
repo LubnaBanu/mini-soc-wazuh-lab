@@ -63,3 +63,22 @@ Five failed logons in 26 seconds were followed by a successful logon 21 seconds 
 
 ### Rule 100502 alerts
 ![Rule 100502 alerts](screenshots/11-rule-100502-alerts.png)
+
+## Phase 2 – Incident Response: Process Containment
+
+A controlled process containment demonstration was performed on the Windows 11 endpoint using PowerShell.
+
+### Steps Performed
+
+1. Started Notepad as a harmless test process.
+2. Identified the running process and recorded its Process ID (PID).
+3. Used the `Stop-Process` command to terminate the process.
+4. Verified that the process was no longer running using `Get-Process`.
+
+### Result
+
+The Notepad process was successfully terminated, and verification confirmed that it was no longer running.
+
+### Evidence
+
+![Phase 2 - Process Containment](screenshots/phase2-Process-Containment.png)
